@@ -1,0 +1,14 @@
+C:\Users\wolfg\Desktop\godmorgenmelding\CustomizedGreeting\bin\Debug\net9.0\CustomizedGreeting.exe
+C:\Users\wolfg\Desktop\godmorgenmelding\CustomizedGreeting\bin\Debug\net9.0\CustomizedGreeting.deps.json
+C:\Users\wolfg\Desktop\godmorgenmelding\CustomizedGreeting\bin\Debug\net9.0\CustomizedGreeting.runtimeconfig.json
+C:\Users\wolfg\Desktop\godmorgenmelding\CustomizedGreeting\bin\Debug\net9.0\CustomizedGreeting.dll
+C:\Users\wolfg\Desktop\godmorgenmelding\CustomizedGreeting\bin\Debug\net9.0\CustomizedGreeting.pdb
+C:\Users\wolfg\Desktop\godmorgenmelding\CustomizedGreeting\obj\Debug\net9.0\CustomizedGreeting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wolfg\Desktop\godmorgenmelding\CustomizedGreeting\obj\Debug\net9.0\CustomizedGreeting.AssemblyInfoInputs.cache
+C:\Users\wolfg\Desktop\godmorgenmelding\CustomizedGreeting\obj\Debug\net9.0\CustomizedGreeting.AssemblyInfo.cs
+C:\Users\wolfg\Desktop\godmorgenmelding\CustomizedGreeting\obj\Debug\net9.0\CustomizedGreeting.csproj.CoreCompileInputs.cache
+C:\Users\wolfg\Desktop\godmorgenmelding\CustomizedGreeting\obj\Debug\net9.0\CustomizedGreeting.dll
+C:\Users\wolfg\Desktop\godmorgenmelding\CustomizedGreeting\obj\Debug\net9.0\refint\CustomizedGreeting.dll
+C:\Users\wolfg\Desktop\godmorgenmelding\CustomizedGreeting\obj\Debug\net9.0\CustomizedGreeting.pdb
+C:\Users\wolfg\Desktop\godmorgenmelding\CustomizedGreeting\obj\Debug\net9.0\CustomizedGreeting.genruntimeconfig.cache
+C:\Users\wolfg\Desktop\godmorgenmelding\CustomizedGreeting\obj\Debug\net9.0\ref\CustomizedGreeting.dll

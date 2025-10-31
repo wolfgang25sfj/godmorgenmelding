@@ -1,0 +1,35 @@
+[Start]
+   |
+   v
+[Check if config file exists (e.g., config.json)]
+   |
+   +----------------> [No: Run Setup Function]
+   |                      |
+   |                      v
+   |                 [Prompt user for initial settings: e.g., default name, age, startup auto-run?]
+   |                      |
+   |                      v
+   |                 [Save to config.json]
+   |                      |
+   +----------------------+
+   |
+   v
+[Load config from file (or use defaults)]
+   |
+   v
+[Get current time (DateTime.Now)]
+   |
+   v
+[Use config defaults or ask for overrides: name, age]
+   |
+   v
+[Determine time of day, day of week]
+   |
+   v
+[Generate and print greeting using loaded config]
+   |
+   v
+[If auto-run enabled in config: Schedule for boot (via code or manual instructions)]
+   |
+   v
+[End]

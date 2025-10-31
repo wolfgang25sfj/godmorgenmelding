@@ -1,0 +1,41 @@
+ALGORITHM: CustomizedGreetingWithConfig
+
+BEGIN
+    configFile = "config.json"
+    
+    IF file exists(configFile):
+        load config from file  // JSON: { "defaultName": "", "defaultAge": 0, "autoRunOnBoot": false }
+    ELSE:
+        // Run first-time setup
+        WRITE "First run detected! Setting up defaults."
+        WRITE "Enter default name:"
+        defaultName = READ STRING
+        WRITE "Enter default age:"
+        defaultAge = PARSE INTEGER(READ STRING)
+        WRITE "Enable auto-run on boot? (y/n)"
+        autoRun = (READ STRING == "y")
+        save to configFile: { defaultName, defaultAge, autoRun }
+    
+    // Use config or override
+    IF config.defaultName != "":
+        name = config.defaultName
+    ELSE:
+        name = READ STRING  // Prompt if no default
+    
+    // Similar for age...
+    
+    // Get current time, determine time/day as before
+    
+    // Generate greeting as before
+    
+    WRITE greeting
+    
+    IF config.autoRun:
+        // Optional: Run auto-startup setup (e.g., add to registry)
+        setupAutoRun()
+    
+END
+
+FUNCTION setupAutoRun():
+    // Windows registry addition (requires admin)
+    // Or instruct user to copy shortcut to Startup folder
